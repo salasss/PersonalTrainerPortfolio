@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michel Dubois | Coach Sportif Élite & Transformation</title>
+    <meta name="description" content="Transformez votre corps et votre vie avec Michel Dubois. Coaching personnalisé, plans nutritionnels et résultats prouvés. Réservez votre consultation gratuite.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="https://unpkg.com/img-comparison-slider@7/dist/styles.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container navbar__container">
+            <a href="#" class="logo">MD<span>.FIT</span></a>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#transformations">Transformations</a></li>
+                <li><a href="#programs">Programmes</a></li>
+                <li><a href="#process">Méthode</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#booking" class="btn btn--primary btn--sm">Réserver</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 1. HERO HEADER -->
+    <header class="hero">
+        <div class="hero__video-container">
+            <img src="assets/images/hero-bg.jpg" alt="Salle de sport" class="hero__video-poster">
+        </div>
+        
+        <div class="hero__overlay"></div>
+        
+        <div class="container hero__content">
+            <h1 class="hero__title">
+                <span class="reveal-text">Transformez Votre Corps,</span>
+                <span class="reveal-text">Transformez Votre Vie</span>
+            </h1>
+            <p class="hero__subtitle">Coaching personnalisé pour des résultats réels et durables.</p>
+            <div class="hero__cta">
+                <a href="#booking" class="btn btn--primary btn--lg">Consultation Gratuite</a>
+                <a href="#transformations" class="btn btn--outline btn--lg">Voir les Résultats</a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <p>Découvrir les transformations</p>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
+            </svg>
+        </div>
+    </header>
+
+    <!-- 2. COACH BIO & SPECIALTIES -->
+    <section class="coach-bio section-padding" id="about">
+        <div class="container">
+            <div class="coach-bio__grid">
+                <div class="coach-bio__image-wrapper">
+                    <div class="coach-bio__image-bg"></div>
+                    <img src="assets/images/coach-photo.jpg" alt="Michel Dubois - Coach Sportif" class="coach-bio__image">
+                </div>
+                
+                <div class="coach-bio__content">
+                    <span class="section-tag">Votre Coach</span>
+                    <h2 class="section-title">Michel Dubois</h2>
+                    <p class="coach-bio__title">Coach Sportif Certifié & Nutritionniste</p>
+                    
+                    <p class="coach-bio__text">
+                        Avec plus de 8 ans d'expérience dans l'industrie du fitness, j'ai aidé des centaines de personnes à libérer leur véritable potentiel. Mon approche combine des méthodes d'entraînement fondées sur la science et des stratégies nutritionnelles durables pour créer des changements de vie profonds, pas juste des solutions rapides.
+                    </p>
+                    
+                    <div class="certifications">
+                        <h3>Certifications</h3>
+                        <ul class="cert-list">
+                            <li>NASM-CPT (National Academy of Sports Medicine)</li>
+                            <li>ISSN-SNS (International Society of Sports Nutrition)</li>
+                            <li>ISSA-PES (Performance Enhancement Specialist)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="specialties">
+                        <h3>Spécialités</h3>
+                        <ul class="specialties-list">
+                            <li>Perte de Poids & Recomposition</li>
+                            <li>Prise de Muscle & Hypertrophie</li>
+                            <li>Performance Athlétique</li>
+                            <li>Coaching Nutritionnel</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="coach-stats" id="stats-counter">
+                        <div class="stat">
+                            <div class="stat__number" data-target="487">0</div>
+                            <p class="stat__label">Clients Transformés</p>
+                        </div>
+                        <div class="stat">
+                            <div class="stat__number" data-target="12">0</div>
+                            <p class="stat__label">Années d'Expérience</p>
+                        </div>
+                        <div class="stat">
+                            <div class="stat__number" data-target="98">0</div>
+                            <p class="stat__label">% Satisfaction Client</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. TRANSFORMATION GALLERY -->
+    <section class="transformations section-padding" id="transformations">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Résultats Réels</span>
+                <h2 class="section-title">Transformations Clients</h2>
+                <p class="section-subtitle">Vraies personnes. Vrai travail. Vrais résultats.</p>
+            </div>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Tout</button>
+                <button class="filter-btn" data-filter="weight-loss">Perte de Poids</button>
+                <button class="filter-btn" data-filter="muscle-gain">Prise de Muscle</button>
+                <button class="filter-btn" data-filter="athletic">Athlétique</button>
+            </div>
+            
+            <div class="transformation-grid">
+                <!-- Card 1 -->
+                <div class="transformation-card" data-category="weight-loss">
+                    <img-comparison-slider class="slider-wrapper">
+                        <img slot="first" src="assets/images/transformation-1-before.jpg" alt="Avant" class="slider-img">
+                        <img slot="second" src="assets/images/transformation-1-after.jpg" alt="Après" class="slider-img">
+                    </img-comparison-slider>
+                    
+                    <div class="transformation-info">
+                        <h3>Le Parcours de Sophie</h3>
+                        <div class="transformation-stats">
+                            <span><i class="icon-weight"></i> -25kg</span>
+                            <span><i class="icon-time"></i> 6 Mois</span>
+                        </div>
+                        <p class="transformation-quote">"Michel a changé ma vie ! Je ne pensais pas pouvoir être aussi énergique."</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="transformation-card" data-category="muscle-gain">
+                    <img-comparison-slider class="slider-wrapper">
+                        <img slot="first" src="assets/images/transformation-2-before.jpg" alt="Avant" class="slider-img">
+                        <img slot="second" src="assets/images/transformation-2-after.jpg" alt="Après" class="slider-img">
+                    </img-comparison-slider>
+                    
+                    <div class="transformation-info">
+                        <h3>La Prise de Masse de Thomas</h3>
+                        <div class="transformation-stats">
+                            <span><i class="icon-muscle"></i> +12kg Muscle</span>
+                            <span><i class="icon-time"></i> 8 Mois</span>
+                        </div>
+                        <p class="transformation-quote">"Le programme était intense mais les résultats parlent d'eux-mêmes."</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="transformation-card" data-category="athletic">
+                    <img-comparison-slider class="slider-wrapper">
+                        <img slot="first" src="assets/images/transformation-3-before.jpg" alt="Avant" class="slider-img">
+                        <img slot="second" src="assets/images/transformation-3-after.jpg" alt="Après" class="slider-img">
+                    </img-comparison-slider>
+                    
+                    <div class="transformation-info">
+                        <h3>La Prépa de Julien</h3>
+                        <div class="transformation-stats">
+                            <span><i class="icon-run"></i> Prêt pour Marathon</span>
+                            <span><i class="icon-time"></i> 4 Mois</span>
+                        </div>
+                        <p class="transformation-quote">"J'ai amélioré mon endurance et ma force simultanément."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. WORKOUT PROGRAMS -->
+    <section class="programs section-padding bg-light" id="programs">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Choisissez Votre Voie</span>
+                <h2 class="section-title">Programmes d'Entraînement</h2>
+            </div>
+            
+            <div class="programs-grid">
+                <!-- Program 1 -->
+                <div class="program-card">
+                    <div class="program-icon">💪</div>
+                    <h3>Prise de Muscle</h3>
+                    <p class="program-desc">Programme axé sur l'hypertrophie avec surcharge progressive.</p>
+                    
+                    <ul class="program-features">
+                        <li>4x/semaine musculation</li>
+                        <li>Plan alimentaire personnalisé</li>
+                        <li>App de suivi</li>
+                        <li>Bilans hebdomadaires</li>
+                    </ul>
+                    
+                    <div class="program-footer">
+                        <p class="program-price">299€</p>
+                        <a href="#booking" class="btn btn--secondary btn--full">Commencer</a>
+                    </div>
+                </div>
+
+                <!-- Program 2 -->
+                <div class="program-card featured">
+                    <div class="badge">Le Plus Populaire</div>
+                    <div class="program-icon">🔥</div>
+                    <h3>Perte de Gras (Shred)</h3>
+                    <p class="program-desc">Conditionnement métabolique haute intensité combiné à la force.</p>
+                    
+                    <ul class="program-features">
+                        <li>5x/semaine entraînement mixte</li>
+                        <li>Nutrition basée sur les macros</li>
+                        <li>Protocoles cardio</li>
+                        <li>Support 24/7</li>
+                    </ul>
+                    
+                    <div class="program-footer">
+                        <p class="program-price">299€</p>
+                        <a href="#booking" class="btn btn--primary btn--full">Commencer</a>
+                    </div>
+                </div>
+
+                <!-- Program 3 -->
+                <div class="program-card">
+                    <div class="program-icon">⚡</div>
+                    <h3>Performance Athlétique</h3>
+                    <p class="program-desc">Conçu pour les athlètes cherchant à améliorer vitesse, puissance et agilité.</p>
+                    
+                    <ul class="program-features">
+                        <li>3x/semaine plyométrie & force</li>
+                        <li>Protocoles de récupération</li>
+                        <li>Analyse vidéo des mouvements</li>
+                        <li>Préparation compétition</li>
+                    </ul>
+                    
+                    <div class="program-footer">
+                        <p class="program-price">349€</p>
+                        <a href="#booking" class="btn btn--secondary btn--full">Commencer</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. HOW IT WORKS -->
+    <section class="process section-padding" id="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">La Méthode</span>
+                <h2 class="section-title">Votre Parcours Coaching</h2>
+            </div>
+            
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Consultation Gratuite</h3>
+                        <p>Nous discutons de vos objectifs, évaluons votre niveau actuel et traçons une feuille de route. (30 min, GRATUIT)</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Programme Sur-Mesure</h3>
+                        <p>Je conçois un plan d'entraînement et de nutrition personnalisé, adapté à votre corps, votre emploi du temps et votre équipement.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Exécution & Suivi</h3>
+                        <p>Vous suivez le plan via notre application. Je surveille vos progrès, votre forme et votre assiduité à chaque étape.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Bilan & Optimisation</h3>
+                        <p>Points hebdomadaires pour ajuster les variables, assurer la progression continue et maintenir votre motivation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. TESTIMONIALS -->
+    <section class="testimonials section-padding bg-dark" id="testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Témoignages</span>
+                <h2 class="section-title text-light">Ce Que Disent Les Clients</h2>
+            </div>
+            
+            <div class="testimonial-carousel">
+                <div class="testimonial-card">
+                    <div class="testimonial-video-placeholder">
+                        <img src="assets/images/testimonial-1.jpg" alt="Vidéo Client">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"Le meilleur investissement pour ma santé ! L'attention aux détails de Michel est inégalée."</p>
+                        <div class="testimonial-author">
+                            <p class="name">Sophie Martin</p>
+                            <p class="result">A perdu 20kg en 4 mois</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-video-placeholder">
+                        <img src="assets/images/testimonial-2.jpg" alt="Vidéo Client">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"J'ai tout essayé avant, mais c'est la seule chose qui a marché. La responsabilité est la clé."</p>
+                        <div class="testimonial-author">
+                            <p class="name">Marc Durand</p>
+                            <p class="result">+7kg de Muscle</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. PRICING PLANS -->
+    <section class="pricing section-padding" id="pricing">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Investissement</span>
+                <h2 class="section-title">Formules de Coaching</h2>
+            </div>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Coaching En Ligne</h3>
+                    <p class="pricing-price">199€<span>/mois</span></p>
+                    <p class="pricing-desc">Parfait pour les personnes autonomes.</p>
+                    
+                    <ul class="pricing-features">
+                        <li class="included">Plans d'entraînement personnalisés</li>
+                        <li class="included">Conseils nutritionnels mensuels</li>
+                        <li class="included">Support par email</li>
+                        <li class="excluded">Appels vidéo hebdomadaires</li>
+                        <li class="excluded">Vidéos de correction de forme</li>
+                    </ul>
+                    
+                    <button class="btn btn--secondary btn--full">Choisir</button>
+                </div>
+                
+                <div class="pricing-card pricing-card--featured">
+                    <div class="badge">Le Plus Populaire</div>
+                    <h3>Coaching Hybride</h3>
+                    <p class="pricing-price">299€<span>/mois</span></p>
+                    <p class="pricing-desc">Le juste milieu entre autonomie et soutien.</p>
+                    
+                    <ul class="pricing-features">
+                        <li class="included">Plans d'entraînement personnalisés</li>
+                        <li class="included">Mises à jour nutrition bi-mensuelles</li>
+                        <li class="included">Support Chat 24/7</li>
+                        <li class="included">Appels vidéo bi-mensuels</li>
+                        <li class="included">Vidéos de correction de forme</li>
+                    </ul>
+                    
+                    <button class="btn btn--primary btn--full">Choisir</button>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>1-on-1 Premium</h3>
+                    <p class="pricing-price">499€<span>/mois</span></p>
+                    <p class="pricing-desc">Responsabilité et conseils maximaux.</p>
+                    
+                    <ul class="pricing-features">
+                        <li class="included">Plans quotidiens 100% sur-mesure</li>
+                        <li class="included">Mises à jour nutrition hebdo</li>
+                        <li class="included">Support prioritaire 24/7</li>
+                        <li class="included">Appels vidéo hebdomadaires</li>
+                        <li class="included">Séances en direct (Virtuel)</li>
+                    </ul>
+                    
+                    <button class="btn btn--secondary btn--full">Choisir</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. BOOKING SECTION -->
+    <section class="booking section-padding bg-light" id="booking">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-content">
+                    <span class="section-tag">Commencez Maintenant</span>
+                    <h2 class="section-title">Prêt à Changer ?</h2>
+                    <p>Réservez votre consultation gratuite de 30 minutes. Nous discuterons de vos objectifs pour voir si nous sommes faits pour travailler ensemble.</p>
+                    <ul class="booking-benefits">
+                        <li>✓ Sans engagement</li>
+                        <li>✓ Avis expert sur votre routine actuelle</li>
+                        <li>✓ Feuille de route claire pour vos objectifs</li>
+                    </ul>
+                </div>
+                
+                <div class="calendly-container">
+                    <!-- Placeholder for Calendly -->
+                    <div class="calendly-mockup">
+                        <div class="mockup-header">
+                            <div class="mockup-profile">
+                                <img src="assets/images/coach-photo.jpg" alt="Coach">
+                                <div>
+                                    <h4>Michel Dubois</h4>
+                                    <p>Consultation Gratuite (30 min)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mockup-body">
+                            <div class="mockup-calendar">
+                                <h5>Janvier 2026</h5>
+                                <div class="calendar-grid">
+                                    <span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span>
+                                    <span class="disabled">29</span><span class="disabled">30</span><span class="disabled">31</span><span>1</span><span>2</span><span>3</span><span>4</span>
+                                    <span>5</span><span>6</span><span>7</span><span>8</span><span class="today active">9</span><span>10</span><span>11</span>
+                                    <span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span>
+                                    <span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span>
+                                </div>
+                            </div>
+                            <div class="mockup-slots">
+                                <h5>Disponibilités le <span id="selected-date">9 Jan</span></h5>
+                                <div class="slots-grid">
+                                    <button class="slot-btn">09:00</button>
+                                    <button class="slot-btn">10:30</button>
+                                    <button class="slot-btn">14:00</button>
+                                    <button class="slot-btn">16:30</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Hidden Form -->
+                        <div class="mockup-form" style="display: none;">
+                            <h5>Entrez vos coordonnées</h5>
+                            <form id="booking-form">
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                    <input type="text" id="nom" placeholder="Nom" required>
+                                    <input type="text" id="prenom" placeholder="Prénom" required>
+                                </div>
+                                <input type="tel" id="telephone" placeholder="Numéro de téléphone" required>
+                                <button type="submit" class="btn btn--primary btn--full">Confirmer le RDV</button>
+                            </form>
+                        </div>
+
+                        <!-- Success Message -->
+                        <div class="mockup-success" style="display: none;">
+                            <div class="success-icon">✓</div>
+                            <h4>Réservation Confirmée !</h4>
+                            <p>Un email de confirmation vous a été envoyé.</p>
+                            <button class="btn btn--outline" style="margin-top: 1rem; color: var(--color-text);" onclick="location.reload()">Nouvelle réservation</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. BLOG SECTION -->
+    <section class="blog section-padding" id="blog">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Centre de Connaissances</span>
+                <h2 class="section-title">Conseils Fitness & Nutrition</h2>
+            </div>
+            
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/images/blog-1.jpg" alt="Conseils Nutrition">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Nutrition</span>
+                        <h3>5 Macros Essentielles pour le Muscle</h3>
+                        <p>Comprendre les protéines, glucides et lipides pour l'hypertrophie optimale...</p>
+                        <div class="blog-meta">
+                            <span>5 min lecture</span>
+                            <a href="#" class="blog-link">Lire la suite →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/images/blog-2.jpg" alt="Conseils Entraînement">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Entraînement</span>
+                        <h3>Pourquoi vous ne perdez pas de poids</h3>
+                        <p>Les erreurs courantes qui bloquent la progression et comment les corriger...</p>
+                        <div class="blog-meta">
+                            <span>4 min lecture</span>
+                            <a href="#" class="blog-link">Lire la suite →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/images/blog-3.jpg" alt="Mental">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Mental</span>
+                        <h3>La Psychologie de la Constance</h3>
+                        <p>Comment construire des habitudes qui durent même quand la motivation baisse...</p>
+                        <div class="blog-meta">
+                            <span>6 min lecture</span>
+                            <a href="#" class="blog-link">Lire la suite →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">MD<span>.FIT</span></a>
+                    <p>Vous aider à devenir la version la plus forte de vous-même.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="YouTube">YT</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#about">À Propos</a></li>
+                        <li><a href="#transformations">Transformations</a></li>
+                        <li><a href="#programs">Programmes</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>bonjour@mdfit.com</p>
+                    <p>+33 6 12 34 56 78</p>
+                    <p>123 Avenue des Champs-Élysées, 75008 Paris</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Michel Dubois Fitness. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/img-comparison-slider@7/dist/index.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
